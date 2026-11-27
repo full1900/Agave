@@ -1,7 +1,7 @@
 //--------------------------------------------------------------------
 //	QuickThreads.h.
 //	11/11/2025.				created.
-//	11/13/2025.				last modified.
+//	11/27/2026.				last modified.
 //--------------------------------------------------------------------
 //	*	QuickThreads - A Part of Agave(TM) Coroutine Framework 
 //		(based on ISO C++20 or later).
@@ -33,6 +33,7 @@ namespace agave
 	{
 	public:
 		virtual void run(void) = 0;
+		virtual ~ITask(void) {};
 	};
 
 
